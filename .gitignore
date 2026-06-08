@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+bundle/
+.cache/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Hardhat / Foundry generated output
+artifacts/
+cache/
+out/
+broadcast/
+.git-local-backup/
+**/.deps/
+**/.states/
+defi-contract-hardhat/ignition/deployments/
+defi-contract-foundry/lib/
+defi-contract-foundry/.gitmodules
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+*.env.docker
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# Local binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Project local artifacts
+defi-backend/cmd/server/server
+defi-backend/tmp/
+docs/images/tmp-current-headers/
+docs/images/temp-screenshot-index.jpg
+docs/images/asset-center.jpg
